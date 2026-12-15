@@ -1,0 +1,617 @@
+
+body{
+margin: 0;
+padding:0;
+
+}
+
+.louis{
+
+/* border: 1px solid black; */
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 5px;
+background-color: rgb(255, 253, 251);
+position:fixed;
+width: 100%;
+}
+
+.menu{
+
+display: flex;
+gap: 20px;
+
+}
+
+.icon{
+
+    display: flex;
+gap: 10px;
+padding: 10px;
+
+}
+
+.holiday{
+
+/* border: 1px solid black; */
+height: 900px;
+background-size: cover;
+margin:-21px;
+background-image: url( louis.png);
+color: white;
+width: 1543.39px;
+
+}
+
+
+.day{
+
+    text-decoration:dashed;
+    /* border:1px solid black; */
+text-align: center;
+padding: 650px;
+
+}
+
+.Explore{
+/* 
+border: 1px solid black; */
+margin-top: 20px;
+background-color: rgb(183, 164, 123);
+/* background-image:url(image.png); */
+margin-right: 3px;
+/* background-size: cover; */
+
+
+}
+
+.the{
+
+/* border: 1px solid rgb(224, 95, 95); */
+text-align: center;
+/* margin-top: 50px; */
+padding-top: 20px;
+
+}
+
+
+.group{
+
+/* border: 1px solid rgb(42, 136, 44);
+display: flex; */
+ display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px 18px;
+    padding: 18px 4%;
+
+}
+
+
+
+img{
+
+    width: 300px;
+    height: 300px;
+
+
+}
+.product{
+
+display: flex;
+
+}
+
+.product p{
+
+font-size: 16px;
+
+}
+
+.chain{
+
+background-image: url(train.png);
+background-size: cover;
+height: 700px;
+width: 1520px;
+margin-top: 20px;
+
+}
+
+.beauty{
+
+    background-color: rgb(246, 250, 250);
+height:800px;
+
+}
+
+.matic{
+
+padding-top: 30px;
+    /* border: 1px solid black; */
+    text-align:center;
+    
+
+}
+
+.center{
+
+display: flex;
+justify-content: center;
+gap:60px;
+
+
+}
+
+.discover{
+
+    margin-top: 100px;
+text-align: center;
+gap:20px;
+
+}
+
+button{
+
+padding: 20px;
+border-radius: 20px;
+background-color:rgb(208, 125, 16);
+border:none;
+color:white;
+
+}
+
+button:hover {
+
+    transition:all 0.5s;
+background-color: rgb(170, 214, 24);
+color: black;
+}
+
+#gift{
+
+text-decoration: none;
+color:aliceblue;
+padding: 10px;
+
+}
+
+.soli{
+border: 1px solid black;
+text-align: center;
+background-color: rgb(225, 130, 146);
+
+}
+
+
+.ground{
+
+background-image: url(car.png);
+background-size: cover;
+height: 700px;
+
+}
+
+.tote{
+
+background-color: antiquewhite;
+
+height:700px;
+}
+
+.walk{
+
+/* border: 1px solid black; */
+text-align: center;
+padding: 20px;
+
+}
+
+.let{
+
+    /* border: 1px solid black; */
+display: flex;
+justify-content: space-around;
+gap:20px;
+padding-top: 20px;
+
+}
+
+
+.lip{
+
+background-image: url(lip.webp);
+background-size: cover;
+height:800px;
+
+}
+
+.rouge{
+/* border: 1px solid black; */
+margin-top: 50px;
+
+}
+
+.LV{
+
+    /* border: 1px solid black; */
+    text-align: center;
+padding-top: 20px;
+
+}
+
+.lipstik{
+
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding-top: 30px;
+
+}
+
+.maison{
+
+text-align: center;
+margin-top: 100px;
+
+}
+
+.shows{
+
+/* border: 1px solid black; */
+
+display: flex;
+justify-content: space-around;
+padding-top: 30px;
+
+}
+
+.pro{
+
+/* border: 1px solid black;      */
+display: flex;
+justify-content: space-around;
+gap: 20px;
+
+}
+
+/* .house{
+
+
+border: 1px solid black;
+
+} */
+
+
+
+.arts{
+
+/* border: 1px solid black; */
+padding-top: 50px;
+width: 400px;
+font-size: 20px;
+
+}
+
+
+.help{
+
+/* border:1px solid black; */
+display:flex;
+justify-content: space-around;
+gap:20px;
+margin-top: 50px;
+padding-top: 40px;
+
+}
+
+.stores{
+
+    font-size: 15px;
+
+}
+
+.sooo{
+
+display: flex;
+justify-content: space-between;
+
+padding: 40px;
+
+}
+
+.sooo p {
+
+    font-size: 15px;
+}
+
+.cook{
+
+display: flex;
+gap: 15px;
+font-size: 15px;;
+
+}
+
+#nooo{
+
+text-align: center;
+
+}
+
+.season{
+
+    border: 1px solid black;
+background-image: url( schl.jpg);
+background-size: cover;
+background-repeat: no-repeat;
+height:1000px;
+
+
+}
+
+.inspired{
+
+text-align: center;
+padding-top: 500px;
+color:rgb(235, 235, 235);
+
+
+}
+
+.inspired h1{
+
+font-size: 50px;
+
+}
+
+.inspired p {
+
+    font-size: 20px;
+}
+
+.winter{
+
+background-image: url( scaf.png);
+background-repeat: no-repeat;
+background-size: cover;
+height: 700px;
+
+
+}
+
+.wonder{
+
+color: rgb(236, 230, 230);
+text-align: center;
+padding-top:400px;
+
+}
+
+.wonder h1 {
+
+font-size: 50px;
+
+}
+
+.wonder p {
+
+font-size: 20px;
+
+}
+
+.pars{
+
+background-image: url(parss.png);
+height: 700px;
+background-size: cover;
+background-repeat: no-repeat;
+
+}
+
+.getway{
+
+text-align: center;
+color: white;
+padding-top: 400px;
+
+}
+
+.getway h1{
+font-size: 50px;
+
+}
+
+.getway{
+font-size: 20px;
+
+}
+
+.group1{
+
+/* border: 1px solid black; */
+display: flex;
+/* padding: 50px; */
+
+}
+
+
+.cover{
+
+border:none;
+display: grid;
+align-items:first baseline ;
+/* justify-content: space-around; */
+width: 500px;
+height: 700px;
+border-radius: 20px;
+
+
+}
+
+.cover p {
+
+    text-align: center;
+
+
+}
+
+.earring{
+
+/* border: 1px solid black; */
+display: flex;
+justify-content: space-around;
+border-radius: 20px;
+
+
+}
+
+
+.scarf{
+
+/* border: 1px soid black; */
+
+display: grid;
+align-items:first baseline ;
+/* justify-content: space-around; */
+width: 500px;
+height: 700px;
+border-radius: 20px;
+}
+
+.scarf p {
+
+    text-align: center;
+}
+
+.pencil{
+
+/* border: 1px solid black; */
+display: flex;
+justify-content: space-around;
+
+
+}
+
+.charm{
+
+/* border: 1px solid black; */
+display: grid;
+align-items:first baseline ;
+/* justify-content: space-around; */
+width: 500px;
+height: 700px;
+border-radius: 20px;
+
+}
+
+.charm p {
+
+    text-align: center;
+}
+
+.ring{
+
+/* border: 1px solid black; */
+display: flex;
+justify-content: space-around;
+
+
+}
+
+.group1 img {
+
+height:300px;
+width: 270px;
+
+}
+
+.summit{
+
+background-image: url(text.png);
+height: 700px;
+
+}
+
+.bold{
+
+text-align: center;
+padding-top:500px;
+color:white;
+
+}
+
+.bold h1{
+
+font-size:50px;
+
+}
+
+.reves{
+
+background-image: url( reves.png);
+height: 800px;
+background-size: cover;
+background-repeat: no-repeat repeat;
+
+}
+
+.fir{
+
+text-align: center ;
+color:rgb(89, 11, 78);
+padding-top: 500px ;
+
+}
+
+.fir h1{ 
+
+font-size: 50px;
+
+} 
+
+.fri p{
+
+    font-size: 20px;
+
+}
+
+#maison{
+
+    padding-top: 50px;
+text-align: center;
+font-size: 50px;
+
+}
+
+.parsss{
+
+background-image: url( valley.png);
+height: 500px;
+background-repeat: no-repeat;
+
+}
+
+.parsss{
+text-align: center;
+color: rgb(171, 183, 84);
+padding-top: 500px ;
+
+}
+
+.parsss h1{
+font-size: 50px;
+
+}
+.parsss p {
+
+    font-size: 20px;
+
+}
+
+#mais{
+text-align: center;
+font-size: 50px;
+margin-top:-100px ;
+}
+
